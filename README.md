@@ -104,7 +104,7 @@ Every call supports `--json` (raw JSON) and `--timeout`. All failures return non
 We would rather tell you upfront than have you find out later:
 
 - **Self-evaluation is same-source.** Candidate library and simulated patterns come from the same physics engine and the same built-in structures. Recall/AUC numbers on the website are regression self-checks, **not generalization accuracy claims** — do not cite them as performance results.
-- **Library status.** The service ships a 27-structure built-in demo gallery and 27 measured-pattern references; the full COD dataset integration is in progress. Results are a research aid, not a certified phase-ID authority.
+- **Library status.** The live service serves a 527,278-structure open crystallography gallery (verified via `/api/health`, 2026-11-29), with frozen Cu Kα1 calibration (10–80°, 0.02° step) and three-state rule checks. Results are a research aid — an auditable shortlist, not a certified phase-ID authority.
 - **Three-state checks are rule-based.** `SUPPORT` / `CONTRADICT` / `INSUFFICIENT` come from textbook-extracted physical rules; they are independent cross-checks, not a guarantee of identification accuracy.
 - **Always verify critical results** against primary literature or standard databases before relying on them in published work.
 
